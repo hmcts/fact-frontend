@@ -368,8 +368,8 @@ __metadata:
   linkType: hard
 
 "@babel/eslint-parser@npm:^7.28.5":
-  version: 7.29.9
-  resolution: "@babel/eslint-parser@npm:7.29.9"
+  version: 7.29.17
+  resolution: "@babel/eslint-parser@npm:7.29.17"
   dependencies:
     "@nicolo-ribaudo/eslint-scope-5-internals": "npm:5.1.1-v1"
     eslint-visitor-keys: "npm:^2.1.0"
@@ -377,7 +377,7 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.11.0
     eslint: ^7.5.0 || ^8.0.0 || ^9.0.0
-  checksum: 10/a3bf296a1fa57211ea3f291a014849e09db2b0119a0b13e329d559d891d5d15af6ec3ee2fb6f94b6c3e9626c3a7752ea16bfa8dd2f319893f996f9b7c46d007d
+  checksum: 10/13acf02f3f372776afd1739514466974b24f072f59376be5cf30907a9fb92785d786db0122f715d0bc096399a488df3d131916096ed5b549045d1119ed2acbea
   languageName: node
   linkType: hard
 
