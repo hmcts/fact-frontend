@@ -5575,7 +5575,7 @@ const RAW_RUNTIME_STATE =
           ["@istanbuljs/schema", "npm:0.1.3"],\
           ["babel-plugin-istanbul", "npm:6.1.1"],\
           ["istanbul-lib-instrument", "npm:5.2.1"],\
-          ["test-exclude", "npm:6.0.0"]\
+          ["test-exclude", "npm:8.0.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -15198,13 +15198,13 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["test-exclude", [\
-      ["npm:6.0.0", {\
-        "packageLocation": "./.yarn/cache/test-exclude-npm-6.0.0-3fb03d69df-8fccb2cb6c.zip/node_modules/test-exclude/",\
+      ["npm:8.0.0", {\
+        "packageLocation": "./.yarn/cache/test-exclude-npm-8.0.0-20b5f8ac32-4f16902c4b.zip/node_modules/test-exclude/",\
         "packageDependencies": [\
           ["@istanbuljs/schema", "npm:0.1.3"],\
           ["glob", "npm:14.0.9"],\
           ["minimatch", "npm:11.0.12"],\
-          ["test-exclude", "npm:6.0.0"]\
+          ["test-exclude", "npm:8.0.0"]\
         ],\
         "linkType": "HARD"\
       }]\
