@@ -325,7 +325,7 @@ const RAW_RUNTIME_STATE =
           ["@azure/identity", "npm:4.13.1"],\
           ["@azure/logger", "npm:1.1.4"],\
           ["@azure/msal-browser", "npm:5.13.0"],\
-          ["@azure/msal-node", "npm:7.2.4"],\
+          ["@azure/msal-node", "npm:7.2.5"],\
           ["open", "npm:10.1.1"],\
           ["tslib", "npm:2.8.1"]\
         ],\
@@ -399,10 +399,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@azure/msal-common", [\
-      ["npm:16.18.0", {\
-        "packageLocation": "./.yarn/cache/@azure-msal-common-npm-16.18.0-1c9c1a9614-0087653111.zip/node_modules/@azure/msal-common/",\
+      ["npm:16.18.1", {\
+        "packageLocation": "./.yarn/cache/@azure-msal-common-npm-16.18.1-9dacb4c9ee-478958fb54.zip/node_modules/@azure/msal-common/",\
         "packageDependencies": [\
-          ["@azure/msal-common", "npm:16.18.0"]\
+          ["@azure/msal-common", "npm:16.18.1"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -415,11 +415,11 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@azure/msal-node", [\
-      ["npm:7.2.4", {\
-        "packageLocation": "./.yarn/cache/@azure-msal-node-npm-7.2.4-d9879ee0c9-11bf2ddaa6.zip/node_modules/@azure/msal-node/",\
+      ["npm:7.2.5", {\
+        "packageLocation": "./.yarn/cache/@azure-msal-node-npm-7.2.5-9277ad6531-420234cdee.zip/node_modules/@azure/msal-node/",\
         "packageDependencies": [\
-          ["@azure/msal-common", "npm:16.18.0"],\
-          ["@azure/msal-node", "npm:7.2.4"],\
+          ["@azure/msal-common", "npm:16.18.1"],\
+          ["@azure/msal-node", "npm:7.2.5"],\
           ["jsonwebtoken", "npm:9.0.3"]\
         ],\
         "linkType": "HARD"\
